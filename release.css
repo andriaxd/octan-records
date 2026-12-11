@@ -233,8 +233,7 @@
 }
 
 .release-card-link:hover .release-card {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 35px rgba(108, 204, 255, 0.15);
+    border-color: rgba(108, 204, 255, 0.5);
 }
 
 /* =============================================
