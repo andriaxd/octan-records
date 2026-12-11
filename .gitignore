@@ -1,0 +1,3 @@
+# VS Code debugger browser profiles (contain history, cookies, sessions)
+.vscode/edge-profile/
+.vscode/chrome-profile/
