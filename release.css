@@ -21,7 +21,7 @@
 .release-cover-col {
     display: flex;
     flex-direction: column;
-    gap: 2rem;
+    gap: 1rem;
 }
 
 .release-cover-wrapper {
@@ -42,9 +42,7 @@
 }
 
 .release-player-wrap {
-    border-radius: 10px;
     overflow: hidden;
-    border: 1px solid rgba(108, 204, 255, 0.15);
 }
 
 .release-player-wrap iframe {
@@ -113,7 +111,7 @@
 .release-title {
     font-size: 3rem;
     font-weight: 700;
-    letter-spacing: 2px;
+    letter-spacing: 0;
     line-height: 1.1;
     color: #f0f0f0;
     margin-bottom: 0.5rem;
@@ -178,13 +176,6 @@
     gap: 1rem;
     padding: 0.9rem 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-    transition: background 0.2s;
-    border-radius: 6px;
-    padding-left: 0.5rem;
-}
-
-.tracklist li:hover {
-    background: rgba(108, 204, 255, 0.04);
 }
 
 .tracklist li:last-child {
@@ -220,20 +211,22 @@
     letter-spacing: 0.5px;
 }
 
-/* Make release cards on index.html clickable */
-.release-card-link {
-    text-decoration: none;
-    color: inherit;
+.bandcamp-link {
     display: block;
+    padding: 0.85rem 1rem;
+    border: 1px solid #333;
+    color: #e0e0e0;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-align: center;
+    text-decoration: none;
+    transition: border-color 0.2s ease, color 0.2s ease;
 }
 
-.release-card-link .release-card {
-    cursor: pointer;
-    transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.release-card-link:hover .release-card {
-    border-color: rgba(108, 204, 255, 0.5);
+.bandcamp-link:hover {
+    border-color: #6cf;
+    color: #6cf;
 }
 
 /* =============================================
