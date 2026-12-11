@@ -109,15 +109,6 @@ header {
   padding: 6rem 0 3rem;
 }
 
-.section-eyebrow {
-  color: #6cf;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.24em;
-  line-height: 1.5;
-  text-transform: uppercase;
-}
-
 .hero h1 {
   font-size: clamp(3.25rem, 8vw, 6.5rem);
   font-weight: 700;
@@ -131,53 +122,11 @@ header {
   color: #aaa;
 }
 
-.hero-actions {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 0.85rem;
-  margin-top: 2rem;
-}
-
-.button {
-  min-height: 48px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.65rem;
-  padding: 0.75rem 1.25rem;
-  border: 1px solid rgba(108, 204, 255, 0.55);
-  border-radius: 4px;
-  color: #eaf8ff;
-  font-size: 0.88rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  text-decoration: none;
-  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-}
-
-.button:hover {
-  transform: translateY(-2px);
-}
-
-.button-secondary {
-  background: rgba(8, 13, 17, 0.35);
-}
-
-.button-secondary:hover {
-  background: rgba(108, 204, 255, 0.12);
-}
-
 /* Sections */
 .section {
   padding: 6rem 2rem;
   max-width: 1200px;
   margin: 0 auto;
-}
-
-.section-eyebrow {
-  margin-bottom: 0.6rem;
-  text-align: center;
 }
 
 .section h2 {
@@ -193,85 +142,6 @@ header {
   font-size: 1.1rem;
   max-width: 800px;
   margin: 0 auto;
-}
-
-.about-layout {
-  display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  align-items: stretch;
-  gap: 3rem;
-  max-width: 980px;
-  margin: 0 auto;
-}
-
-.about-copy {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 1.25rem;
-}
-
-.section .about-copy p {
-  max-width: none;
-  margin: 0;
-  text-align: left;
-  line-height: 1.9;
-}
-
-.about-note {
-  padding: 1.75rem;
-  border: 1px solid rgba(108, 204, 255, 0.2);
-  border-radius: 10px;
-  background: linear-gradient(145deg, rgba(108, 204, 255, 0.08), rgba(26, 26, 26, 0.78));
-}
-
-.section .about-note .about-note-label {
-  margin: 0 0 0.6rem;
-  color: #6cf;
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-align: left;
-  text-transform: uppercase;
-}
-
-.section .about-note > p:not(.about-note-label) {
-  margin: 0;
-  color: #d0d7da;
-  font-size: 1rem;
-  line-height: 1.7;
-  text-align: left;
-}
-
-.about-facts {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-  margin-top: 1.5rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.09);
-}
-
-.about-facts div {
-  display: flex;
-  flex-direction: column;
-}
-
-.about-facts strong {
-  color: #f2f7f9;
-  font-size: 1.5rem;
-  line-height: 1.2;
-}
-
-.about-facts span {
-  color: #8e9ba1;
-  font-size: 0.7rem;
-  letter-spacing: 0.04em;
-}
-
-.section p.section-intro {
-  margin: -1.4rem auto 2rem;
-  font-size: 0.98rem;
 }
 
 /* Artist Grid */
@@ -291,11 +161,6 @@ header {
   border-top: 1px solid #303030;
 }
 
-.artist-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 30px rgba(108, 204, 255, 0.2);
-}
-
 .artist-card img {
   display: block;
   width: 100%;
@@ -310,28 +175,15 @@ header {
   font-weight: 500;
 }
 
-.artist-card p {
-  padding: 0 1.5rem 1.5rem;
-  color: #6cf;
-  font-size: 0.9rem;
-  text-align: left;
-  transition: color 0.2s ease;
-}
-
-.artist-card-link:hover .artist-card p {
-  color: #bdeaff;
-}
-
 /* Release Grid */
 .release-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
   gap: 2rem;
   margin-top: 2rem;
-}
-
-.flatness-card {
-  grid-column: 2;
 }
 
 .release-card {
@@ -369,12 +221,6 @@ header {
   width: 100%;
   margin-left: 0;
   margin-right: 0;
-}
-
-@media (max-width: 960px) {
-  .flatness-card {
-    grid-column: auto;
-  }
 }
 
 .release-tracklist-mini {
@@ -423,19 +269,6 @@ header {
   transition: color 0.2s;
 }
 
-.player iframe {
-  border-radius: 8px;
-}
-
-.release-label {
-  color: #aaa;
-  margin-bottom: 0.75rem;
-  text-align: left;
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
-
 .release-artists {
   list-style: none;
   padding: 0;
@@ -456,13 +289,6 @@ header {
   content: '·';
   margin-left: 0.8rem;
   color: #444;
-}
-
-.release-desc {
-  color: #888;
-  font-size: 0.9rem;
-  line-height: 1.65;
-  text-align: left;
 }
 
 /* Footer */
@@ -570,12 +396,11 @@ footer {
     padding: 3rem 1rem;
   }
 
-  .about-layout {
-    grid-template-columns: 1fr;
-    gap: 1.75rem;
-  }
-
   .section h2 {
     font-size: 2rem;
+  }
+
+  .release-grid {
+    grid-template-columns: 1fr;
   }
 }
